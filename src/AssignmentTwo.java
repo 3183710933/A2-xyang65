@@ -29,11 +29,13 @@ import java.util.concurrent.TimeUnit;
  * Every method that changes the system prints a clear log message, so the whole
  * scripted simulation can be followed from the console output.
  * <p>
- * GenAI declaration (complete and keep in the submission comments):
- * I acknowledge that I have used Generative AI tools to complete this
- * assessment in accordance with the conditions outlined in the Assessment
- * Brief. I used [insert name of GenAI tool(s)] to [briefly describe how the
- * tool(s) were used, e.g. generate ideas, check grammar, organise structure].
+ * GenAI declarationI acknowledge that I have used Generative AI tools to complete this
+assessment in accordance with the conditions outlined in the Assessment
+Brief. I used [DeepSeek / ChatGPT] to research object-oriented design
+ideas, clarify Java collection, file I/O and concurrency concepts, and
+assist with debugging compilation and logic errors. All suggested code
+was reviewed, tested and adapted by me, and I can explain and demonstrate
+every part of the design and implementation.
  */
 public class AssignmentTwo {
 
