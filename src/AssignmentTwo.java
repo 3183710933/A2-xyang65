@@ -31,7 +31,7 @@ import java.util.concurrent.TimeUnit;
  * <p>
  * GenAI declarationI acknowledge that I have used Generative AI tools to complete this
 assessment in accordance with the conditions outlined in the Assessment
-Brief. I used [DeepSeek / ChatGPT] to research object-oriented design
+Brief. I used [DeepSeek ] to research object-oriented design
 ideas, clarify Java collection, file I/O and concurrency concepts, and
 assist with debugging compilation and logic errors. All suggested code
 was reviewed, tested and adapted by me, and I can explain and demonstrate
