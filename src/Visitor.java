@@ -106,4 +106,3 @@ public class Visitor extends Person implements Comparable<Visitor> {
         return "Visitor { " + super.toString() + " | Ticket: " + ticketType + " }";
     }
 }
-a
